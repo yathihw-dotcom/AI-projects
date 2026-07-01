@@ -1,0 +1,6 @@
+{
+  "name": "MeDoctor",
+  "description": "A virtual medical symptom analyzer that predicts potential conditions, suggests simple medications, and recommends medical specialists to consult.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
